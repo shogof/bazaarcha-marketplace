@@ -264,8 +264,7 @@ body {
   cursor: pointer;
   transition: 0.3s;
 }
-
-.tab-btn:hover {
+social .tab-btn:hover {
   background: #e0e8f4;
 }
 
@@ -420,18 +419,19 @@ body {
   background: #e8f0fe;
   width: 55px;
   height: 55px;
-  border-radius: 50%;
+  border-radius: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #0d6cb9;
-  font-size: 1.8rem;
+  font-size: 2rem;
   transition: 0.3s;
   text-decoration: none;
+  padding-right: 0.2rem;
 }
 
 .social-icon:hover {
-  background: #0d6cb9;
+  background: #91d4d4;
   color: white;
   transform: scale(1.05);
 }
@@ -608,7 +608,6 @@ section {
 
 /* Tablet */
 @media (max-width: 900px) {
-
   .header {
     padding: 0.6rem 1.5rem;
   }
@@ -642,7 +641,6 @@ section {
 
 /* Mobile devices */
 @media (max-width: 700px) {
-
   /* HEADER */
   .header {
     display: grid;
@@ -891,7 +889,6 @@ section {
 
 /* Small phones */
 @media (max-width: 380px) {
-
   .header {
     padding: 0.5rem 0.7rem;
   }
@@ -973,4 +970,3 @@ button {
     animation-duration: 0.01ms !important;
   }
 }
-
