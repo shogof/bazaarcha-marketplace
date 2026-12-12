@@ -539,22 +539,47 @@ document.querySelectorAll(".nav-link").forEach((link) => {
 
 // ========== CONTACT FORM ==========
 const contactForm = document.getElementById("contactForm");
+
 if (contactForm) {
-  contactForm.addEventListener("submit", (e) => {
+  contactForm.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    const name = document.getElementById("contactName").value;
-    const product = document.getElementById("productName").value;
+    const name = document.getElementById("contactName").value.trim();
+    const product = document.getElementById("productName").value.trim();
+    const submitButton = contactForm.querySelector('button[type="submit"]');
 
     if (product === "") {
       showToast("❌ Please enter the product name you're interested in");
       return;
     }
 
-    showToast(
-      `📩 Thank you ${name}! We'll contact you about "${product}" soon.`
-    );
-    contactForm.reset();
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+
+    try {
+      const response = await fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: {
+          Accept: "application/json",
+        },
+      });
+
+      if (response.ok) {
+        showToast(
+          `📩 Thank you ${name}! We'll contact you about "${product}" soon.`
+        );
+
+        contactForm.reset();
+      } else {
+        showToast("❌ Message could not be sent. Please try again.");
+      }
+    } catch (error) {
+      showToast("❌ Something went wrong. Please check your connection.");
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = "Send Message";
+    }
   });
 }
 
