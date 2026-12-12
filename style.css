@@ -121,19 +121,19 @@ body {
 }
 
 .slide-1 {
-  background-image: url("images/slide1.avif");
+  background-image: url("Images/slide1.avif");
 }
 .slide-2 {
-  background-image: url("images/slide2.jfif");
+  background-image: url("Images/slide2.jfif");
 }
 .slide-3 {
-  background-image: url("images/slide11.jpg");
+  background-image: url("Images/slide11.jpg");
 }
 .slide-4 {
-  background-image: url("images/p6.jpg");
+  background-image: url("Images/p6.jpg");
 }
 .slide-5 {
-  background-image: url("images/slide4.jpg");
+  background-image: url("Images/slide4.jpg");
 }
 
 .slide-content {
