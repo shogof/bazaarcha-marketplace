@@ -580,3 +580,397 @@ body {
     padding: 0.15rem 0.35rem;
   }
 }
+
+/* ==========================================
+   MOBILE & TABLET RESPONSIVE IMPROVEMENTS
+   Bazaarcha
+========================================== */
+
+/* Prevent horizontal overflow */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Better section spacing */
+section {
+  scroll-margin-top: 90px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+
+  .header {
+    padding: 0.6rem 1.5rem;
+  }
+
+  .nav {
+    gap: 1.3rem;
+  }
+
+  .nav-link {
+    font-size: 0.95rem;
+  }
+
+  .logo img {
+    width: 85px;
+    height: 48px;
+  }
+
+  .about-section,
+  .contact-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .products-section {
+    padding: 3.5rem 1.5rem;
+  }
+
+  .product-img {
+    height: 230px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 700px) {
+
+  /* HEADER */
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "logo language"
+      "nav nav";
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 1rem;
+  }
+
+  .logo {
+    grid-area: logo;
+  }
+
+  .logo img {
+    width: 72px;
+    height: 42px;
+    object-fit: contain;
+  }
+
+  .language-selector {
+    grid-area: language;
+    justify-content: flex-end;
+    margin: 0;
+    gap: 0.4rem;
+  }
+
+  .lang-btn {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.55rem;
+  }
+
+  .nav {
+    grid-area: nav;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(0.8rem, 4vw, 1.7rem);
+    width: 100%;
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  /* HERO */
+  .hero {
+    margin-top: 90px;
+    height: calc(100svh - 90px);
+    min-height: 420px;
+  }
+
+  .slide-content {
+    padding: 1rem;
+  }
+
+  .slide-content h2 {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    margin-bottom: 0.8rem;
+  }
+
+  .slide-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 90%;
+  }
+
+  .dots {
+    bottom: 18px;
+    gap: 9px;
+  }
+
+  /* ABOUT */
+  .about-section {
+    padding: 3.5rem 1.3rem;
+  }
+
+  .about-section h2,
+  .section-title {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .about-section p {
+    font-size: 0.92rem;
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .craft-tags {
+    gap: 0.65rem;
+  }
+
+  .craft-tag {
+    font-size: 0.78rem;
+    padding: 0.55rem 0.9rem;
+  }
+
+  /* PRODUCTS */
+  .products-section {
+    padding: 3.5rem 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.88rem;
+    line-height: 1.6;
+    padding: 0 0.4rem;
+  }
+
+  .category-tabs {
+    gap: 0.55rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tab-btn {
+    padding: 0.6rem 0.85rem;
+    font-size: 0.76rem;
+  }
+
+  /* Product gallery */
+  .gallery-container {
+    width: 100%;
+    gap: 0;
+  }
+
+  .gallery-wrapper {
+    width: 100%;
+    padding: 0 0.5rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .product-card {
+    border-radius: 12px;
+    min-width: 0;
+  }
+
+  .product-img {
+    height: 180px;
+  }
+
+  .product-info {
+    padding: 0.7rem;
+  }
+
+  .product-title {
+    font-size: 0.82rem;
+    line-height: 1.4;
+  }
+
+  .product-price {
+    font-size: 0.78rem;
+  }
+
+  .init-btn {
+    font-size: 0.75rem;
+    padding: 0.65rem 0.3rem;
+  }
+
+  /* Gallery arrows */
+  .gallery-arrow {
+    position: absolute;
+    z-index: 5;
+    width: 32px;
+    height: 32px;
+    font-size: 1.3rem;
+    background: rgba(13, 108, 185, 0.9);
+  }
+
+  .prev-arrow {
+    left: -5px;
+  }
+
+  .next-arrow {
+    right: -5px;
+  }
+
+  /* CONTACT */
+  .contact-section {
+    padding: 3.5rem 1.3rem;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    width: 100%;
+  }
+
+  .contact-info h3 {
+    font-size: 1.15rem;
+  }
+
+  .contact-info p {
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  .social-icons {
+    gap: 1rem;
+  }
+
+  .social-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.3rem;
+  }
+
+  .contact-form {
+    gap: 0.85rem;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 0.85rem;
+  }
+
+  .contact-form button {
+    padding: 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 1.7rem 1rem;
+    font-size: 0.76rem;
+    line-height: 1.8;
+  }
+
+  /* TOAST */
+  .toast {
+    left: 12px;
+    right: 12px;
+    bottom: 15px;
+    text-align: center;
+    font-size: 0.82rem;
+    padding: 12px 15px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+
+  .header {
+    padding: 0.5rem 0.7rem;
+  }
+
+  .logo img {
+    width: 62px;
+    height: 38px;
+  }
+
+  .nav {
+    gap: 0.8rem;
+  }
+
+  .nav-link {
+    font-size: 0.72rem;
+  }
+
+  .lang-btn {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.4rem;
+  }
+
+  .hero {
+    margin-top: 84px;
+    height: calc(100svh - 84px);
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .product-img {
+    height: 240px;
+  }
+
+  .product-title {
+    font-size: 0.9rem;
+  }
+
+  .product-price {
+    font-size: 0.85rem;
+  }
+
+  .tab-btn {
+    font-size: 0.7rem;
+    padding: 0.55rem 0.7rem;
+  }
+}
+
+/* Landscape phones */
+@media (max-width: 900px) and (orientation: landscape) {
+  .hero {
+    min-height: 350px;
+    height: calc(100svh - 70px);
+  }
+
+  .slide-content h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Accessibility and touch improvements */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
